@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Makeup by Nabia x Aleeza</title>
+<meta name="description" content="Bridal, mehndi and party makeup looks by Nabia x Aleeza.">
+<meta name="theme-color" content="#0C0A09">
+<link rel="canonical" href="https://makeupbynabiaxaleeza.com/gallery.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="nav is-stuck">
+  <div class="wrap nav__inner">
+    <a class="nav__brand" href="index.html">
+      <span class="nav__brand-top">Makeup by</span>
+      <span class="nav__brand-name">Nabia x Aleeza</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a class="nav__link" href="index.html#about">About</a>
+      <a class="nav__link" href="index.html#pricing">Pricing</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="policies.html">Policies</a>
+      <a class="btn nav__cta" href="index.html#booking"><span>Book Now</span></a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">Our Work</p>
+    <h1 class="pagehead__title">Gallery</h1>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="filters">
+      <button class="filter is-active" type="button" data-filter="all">All</button>
+      <button class="filter" type="button" data-filter="bridal">Bridal</button>
+      <button class="filter" type="button" data-filter="mehndi">Mehndi</button>
+      <button class="filter" type="button" data-filter="party">Party</button>
+    </div>
+
+    <div class="grid" data-portfolio></div>
+
+    <div class="center" style="margin-top:3.5rem">
+      <a class="btn btn--solid" href="index.html#booking"><span>Book your date</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__name">Nabia x Aleeza</p>
+    <div class="footer__links">
+      <a class="footer__link" data-wa="Hi! I'd like to enquire about a booking." href="#">WhatsApp</a>
+      <a class="footer__link" data-ig href="#"><span data-ig-handle>Instagram</span></a>
+      <a class="footer__link" href="policies.html">Policies</a>
+      <a class="footer__link" href="index.html">Home</a>
+      <a class="footer__link" data-email href="#">Email</a>
+    </div>
+    <p class="footer__meta">
+      <span data-city>Karachi</span> &nbsp;·&nbsp; Bookings online only
+      &nbsp;·&nbsp; &copy; <span data-year>2026</span> Makeup by Nabia x Aleeza
+    </p>
+  </div>
+</footer>
+
+<a class="wa-float is-vis" data-wa="Hi! I'd like to enquire about a booking." href="#" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
+</a>
+
+<div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb__close" type="button">Close</button>
+  <button class="lb__btn lb__btn--prev" type="button" aria-label="Previous">&#8249;</button>
+  <img class="lb__img" src="" alt="">
+  <button class="lb__btn lb__btn--next" type="button" aria-label="Next">&#8250;</button>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Policies — Makeup by Nabia x Aleeza</title>
+<meta name="description" content="Booking policies for Makeup by Nabia x Aleeza: advance payment, cancellations, timing, attendants and studio rules.">
+<meta name="theme-color" content="#0C0A09">
+<link rel="canonical" href="https://makeupbynabiaxaleeza.com/policies.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .pollist { max-width: 760px; margin-inline: auto; counter-reset: p; }
+  .pollist li {
+    position: relative;
+    padding: 1.6rem 0 1.6rem 3.4rem;
+    border-bottom: 1px solid var(--line-soft);
+  }
+  .pollist li::before {
+    counter-increment: p;
+    content: counter(p, decimal-leading-zero);
+    position: absolute;
+    left: 0; top: 1.9rem;
+    font-family: var(--font-sans);
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: var(--accent-dim);
+  }
+  .intake {
+    max-width: 760px;
+    margin: 3.5rem auto 0;
+    background: linear-gradient(160deg, var(--surface-2), var(--surface));
+    border: 1px solid var(--line-soft);
+    padding: clamp(1.8rem, 4vw, 2.8rem);
+  }
+  .intake ul { margin-top: 1.2rem; }
+  .intake li {
+    padding: 0.62rem 0;
+    border-bottom: 1px solid var(--line-soft);
+    font-variant: small-caps;
+    letter-spacing: 0.06em;
+  }
+  .intake li:last-child { border-bottom: 0; }
+</style>
+</head>
+<body>
+
+<header class="nav is-stuck">
+  <div class="wrap nav__inner">
+    <a class="nav__brand" href="index.html">
+      <span class="nav__brand-top">Makeup by</span>
+      <span class="nav__brand-name">Nabia x Aleeza</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a class="nav__link" href="index.html#about">About</a>
+      <a class="nav__link" href="index.html#pricing">Pricing</a>
+      <a class="nav__link" href="gallery.html">Gallery</a>
+      <a class="nav__link" href="policies.html">Policies</a>
+      <a class="btn nav__cta" href="index.html#booking"><span>Book Now</span></a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="pagehead">
+  <div class="wrap">
+    <p class="eyebrow">Please Read In Full</p>
+    <h1 class="pagehead__title">Booking Policies</h1>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="wrap">
+    <ul class="pollist" id="pollist"></ul>
+
+    <div class="intake">
+      <p class="eyebrow eyebrow--accent" style="margin-bottom:0.8rem">To Book, Please Send</p>
+      <p class="lede" style="margin-bottom:0">
+        Use the booking form on the home page and this is filled in for you automatically.
+      </p>
+      <ul>
+        <li>Your name</li>
+        <li>Date</li>
+        <li>Day</li>
+        <li>Package</li>
+        <li>Event</li>
+        <li>Number of people</li>
+        <li>WhatsApp contact</li>
+        <li>Ready time</li>
+      </ul>
+    </div>
+
+    <div class="center" style="margin-top:3.5rem">
+      <a class="btn btn--solid" href="index.html#booking"><span>I agree — book now</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="footer__name">Nabia x Aleeza</p>
+    <div class="footer__links">
+      <a class="footer__link" data-wa="Hi! I'd like to enquire about a booking." href="#">WhatsApp</a>
+      <a class="footer__link" data-ig href="#"><span data-ig-handle>Instagram</span></a>
+      <a class="footer__link" href="gallery.html">Gallery</a>
+      <a class="footer__link" href="index.html">Home</a>
+      <a class="footer__link" data-email href="#">Email</a>
+    </div>
+    <p class="footer__meta">
+      <span data-city>Karachi</span> &nbsp;·&nbsp; Bookings online only
+      &nbsp;·&nbsp; &copy; <span data-year>2026</span> Makeup by Nabia x Aleeza
+    </p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var host = document.getElementById("pollist");
+    host.innerHTML = SITE.policies.map(function (p) {
+      return "<li>" + p.text.replace(/[&<>]/g, function (m) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[m];
+      }) + "</li>";
+    }).join("");
+  });
+</script>
+</body>
+</html>
