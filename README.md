@@ -107,10 +107,15 @@ Then visit `http://localhost:8000`.
 
 Pushing to the `main` branch publishes the site via GitHub Pages.
 
-### Custom domain
+### Custom domain — do this second
 
-The `CNAME` file already contains `makeupbynabiaxaleeza.com`. At your domain
-registrar, set these DNS records:
+The custom domain is **not switched on yet**, on purpose: until DNS points at
+GitHub, a `CNAME` file would redirect the working `github.io` address to a
+domain that doesn't resolve, and the site would look broken.
+
+So: set up DNS first, confirm it has propagated, then turn the domain on.
+
+At your domain registrar, set these records:
 
 **Apex domain** — four `A` records pointing to:
 
@@ -123,8 +128,12 @@ registrar, set these DNS records:
 
 **www** — one `CNAME` record pointing to `<github-username>.github.io`
 
-Then in the repository: **Settings → Pages → Custom domain**, enter the domain,
-and tick **Enforce HTTPS** once the certificate is issued (can take up to 24h).
+Once those records resolve, go to **Settings → Pages → Custom domain**, enter
+`makeupbynabiaxaleeza.com` and save. GitHub writes the `CNAME` file for you.
+Tick **Enforce HTTPS** once the certificate is issued (can take up to 24h).
+
+A local `CNAME.txt` is kept in the working folder as a reminder of the intended
+domain; it is git-ignored and does nothing.
 
 ---
 
